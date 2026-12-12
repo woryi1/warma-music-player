@@ -1,0 +1,80 @@
+{
+  "$schema": "../schemas/project.schema.json",
+  "project_id": "m_3ezh",
+  "author": {
+    "name": "沃玛音乐之旅",
+    "id": "1671017398"
+  },
+  "entry": "main.lua",
+  "version": "1.0.0",
+  "taptap_publish": {
+    "title": "沃玛音乐播放器",
+    "description": "就只是一个沃玛的播放器 \n原版来自于于空青FARGO\n移植这东西，快给我移植4了\n总之移植不易，还望各位沃沃头们喜欢\n耗费大费鱼 token 6 元",
+    "category": "music",
+    "screen_orientation": "portrait",
+    "collection_type": "music",
+    "trial_note": "真的太喜欢沃玛了 无论怎么说，还望各位玩的开心哦  其实这只是个音乐播放器而已，而且因为 TapTap 的一些原因，导致一起起来很麻烦，而且其实有 bug 的，还望各位反馈哦",
+    "app_platforms": "1,2",
+    "app_id": 1154408,
+    "developer_id": 578775,
+    "miniapp_id": "tapmc14mu2quf08yoy",
+    "gameplay_demo_video_id": 6236128
+  },
+  "assets": {
+    "icon": "./game_material/ICON_2026-12-12T08-45-18_01.png",
+    "screenshots": [
+      "./game_material/SCREENSHOT_2026-12-12T08-45-18_01.png",
+      "./game_material/SCREENSHOT_2026-12-12T08-45-18_02.png",
+      "./game_material/SCREENSHOT_2026-12-12T08-45-18_03.png"
+    ],
+    "promotional_image": "./game_material/PROMO_2026-12-12T08-45-18_01.jpg",
+    "source_screenshots": [
+      "_uploads/9b578be19c205d80c773c7404a089037aa2d0e002c20e55352929e6026f261d7.png"
+    ],
+    "icon_url": "https://img-tc.tapimg.com/market/images/Fs8qWNefb6xds2qvY6yioDV1lHYh.png",
+    "screenshot_urls": [
+      "https://img-tc.tapimg.com/market/images/Fjgr-SszVBBVG1TfnK1QMVAJi8Rs.png",
+      "https://img-tc.tapimg.com/market/images/FkUUJ3Byrpoz3uJF6BaHSbXoeOPr.png",
+      "https://img-tc.tapimg.com/market/images/FjMXtKv5gjqzIoBMx1MBUzFF1qUt.png"
+    ],
+    "promotional_image_url": "https://img-tc.tapimg.com/market/images/Fl33clwUqMkUMd3oPZYOIi_SnRSD.jpg",
+    "cover_horizontal": "./game_material/COVER_HORIZONTAL_2026-12-12T08-46-15_01.png",
+    "cover_horizontal_url": "https://img-tc.tapimg.com/market/images/FnHBODyXnKTu6Z81jHunHA78593T.png",
+    "cover_vertical": "./game_material/COVER_VERTICAL_2026-12-12T08-46-33_01.png",
+    "cover_vertical_url": "https://img-tc.tapimg.com/market/images/FhqG_oQrRa4eCFu5YCUrcHpcUDwk.png",
+    "square_promotional_image": "./game_material/SQUARE_PROMO_2026-12-12T08-47-11_01.jpg",
+    "square_promotional_image_url": "https://img-tc.tapimg.com/market/images/FmQhb53XTQTxUdcX9Kp8atcB_kj2.jpg"
+  },
+  "name": "沃玛音乐播放器",
+  "description": {
+    "short": "把喜欢的歌，放进今天。十二首歌，十二个小小的世界。",
+    "long": "收录十二首完整曲目与对应的角色动画。探索会呼吸的小小世界，横竖屏自适应，支持触屏播放、歌曲列表与本地收藏。"
+  },
+  "dc_publish_sync": {
+    "synced": true,
+    "dcVersion": "V-20261212",
+    "dcStatus": "INIT",
+    "baseFields": {
+      "title": "沃玛音乐播放器",
+      "description": "就只是一个沃玛的播放器 \n原版来自于于空青FARGO\n移植这东西，快给我移植4了\n总之移植不易，还望各位沃沃头们喜欢\n耗费大费鱼 token 6 元",
+      "category": "music",
+      "trial_note": "真的太喜欢沃玛了 无论怎么说，还望各位玩的开心哦  其实这只是个音乐播放器而已，而且因为 TapTap 的一些原因，导致一起起来很麻烦，而且其实有 bug 的，还望各位反馈哦",
+      "icon_url": "https://img-tc.tapimg.com/market/images/Fs8qWNefb6xds2qvY6yioDV1lHYh.png",
+      "banner_url": "https://img-tc.tapimg.com/market/images/Fl33clwUqMkUMd3oPZYOIi_SnRSD.jpg",
+      "square_promo_url": "https://img-tc.tapimg.com/market/images/FmQhb53XTQTxUdcX9Kp8atcB_kj2.jpg",
+      "cover_horizontal_url": "https://img-tc.tapimg.com/market/images/FnHBODyXnKTu6Z81jHunHA78593T.png",
+      "cover_vertical_url": "https://img-tc.tapimg.com/market/images/FhqG_oQrRa4eCFu5YCUrcHpcUDwk.png",
+      "screenshot_urls": [
+        "https://img-tc.tapimg.com/market/images/Fjgr-SszVBBVG1TfnK1QMVAJi8Rs.png",
+        "https://img-tc.tapimg.com/market/images/FkUUJ3Byrpoz3uJF6BaHSbXoeOPr.png",
+        "https://img-tc.tapimg.com/market/images/FjMXtKv5gjqzIoBMx1MBUzFF1qUt.png"
+      ]
+    },
+    "pending": {},
+    "baseGameplayDemoVideoId": 6236128
+  },
+  "metadata": {
+    "updated_at": "2026-12-12T09:10:03.209Z",
+    "promo_dependent_hash": "8623af3e9f0ef656bb83f7d24f0b8bd0"
+  }
+}
